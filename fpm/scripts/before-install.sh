@@ -1,3 +1,5 @@
+#!/bin/bash
+
 LOG=/tmp/gerrit-installer.log
 [ ! -f $LOG ] || chmod a+rw $LOG
 echo "Using log file $LOG"
@@ -23,12 +25,19 @@ fi
 
 
 echo -n "Checking Java version ... "
-JAVA_VERSION=$(java -version 2>&1)
-[ $? != 0 ] && echo -e "NOT FOUND\nPlease install Java 21 or later and try again" && exit 2
+JAVA_VERSION=$(java -version 2>&1 | head -n 1 | grep -oE '[0-9]+(\.[0-9]+)*' | head -n 1)
+[ "$JAVA_VERSION" != "" ] || (echo -e "NOT FOUND\nPlease install Java 21 or later and try again" && exit 2)
 
-VERSION=`expr "$JAVA_VERSION" : '.*"\(21\..*\)["_]'`
+IFS='.' read -r VERSION JAVA_MINOR JAVA_PATCH JAVA_FIX <<< "$JAVA_VERSION"
+export JAVA_MINOR="${JAVA_MINOR:-0}"
+export JAVA_PATCH="${JAVA_PATCH:-0}"
+export JAVA_FIX="${JAVA_FIX:-0}"
+
 echo "$VERSION"
-test "$VERSION" "<" "17" && echo "ERROR: Java 21 or later is required by Gerrit" && exit 3
+
+echo -n "Checking for Java4Shell (CVE-2026-114938) fix: $JAVA_VERSION >= 21.0.13.1 ..."
+test $VERSION -le 21 && test $JAVA_MINOR -le 0 && test $JAVA_PATCH -le 13 && $JAVA_FIX -le 1 && \
+  echo "**FAILED: Upgrade Java to 21.0.13.1 or later**" && exit 4
 
 # Script is invoked even before upgrade, we need to stop Gerrit if active
 GERRIT_PID=$(ps -o pid,command -u $USER | grep gerrit | awk '{print $1}')
