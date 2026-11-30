@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9f0d8f8d_947e547b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054778
+      },
+      "writtenOn": "2026-11-30T08:42:39Z",
+      "side": 1,
+      "message": "Syntax errors:\n\n```\n\u003e bash -n fpm/scripts/before-install.sh\nfpm/scripts/before-install.sh: line 37: syntax error near unexpected token `(\u0027\nfpm/scripts/before-install.sh: line 37: `echo -n \"Checking for Java4Shell (CVE-2026-114938) fix: $JAVA_VERSION \u003e\u003d 21.0.13.1 ...\"\u0027\n```",
+      "revId": "39b2db9a1e0c442404ed7f105c5eaf62fe8a9194",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    }
+  ]
+}
