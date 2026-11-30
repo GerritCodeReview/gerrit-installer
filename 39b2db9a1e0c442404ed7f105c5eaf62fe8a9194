@@ -37,6 +37,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "63e2a7f2_d9730c76",
+        "filename": "fpm/scripts/before-install.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1006192
+      },
+      "writtenOn": "2026-11-30T14:22:02Z",
+      "side": 1,
+      "message": "Good point: this script is for Gerrit v3.13, where the only supported version was Java 21.\nLet me change the check for Java 21 *only* and failing if a newer version is installed.",
+      "parentUuid": "8e862a9c_c0a81ec8",
+      "revId": "39b2db9a1e0c442404ed7f105c5eaf62fe8a9194",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "040de92b_7d0955ce",
         "filename": "fpm/scripts/before-install.sh",
         "patchSetId": 1
