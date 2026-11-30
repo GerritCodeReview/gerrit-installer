@@ -18,6 +18,24 @@
       "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d749ccc1_1a426cc9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1006192
+      },
+      "writtenOn": "2026-11-30T14:39:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9f0d8f8d_947e547b",
+      "revId": "39b2db9a1e0c442404ed7f105c5eaf62fe8a9194",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8e862a9c_c0a81ec8",
@@ -53,6 +71,24 @@
       "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "42e1a644_549c33fe",
+        "filename": "fpm/scripts/before-install.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1006192
+      },
+      "writtenOn": "2026-11-30T14:39:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "63e2a7f2_d9730c76",
+      "revId": "39b2db9a1e0c442404ed7f105c5eaf62fe8a9194",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "040de92b_7d0955ce",
@@ -66,6 +102,30 @@
       "writtenOn": "2026-11-30T08:53:06Z",
       "side": 1,
       "message": "```\n\u003e bash -c \u0027JAVA_FIX\u003d0; $JAVA_FIX -le 1\u0027\nbash: 0: command not found\n```\n\nThis will bypass the check for example for `21.0.13`",
+      "range": {
+        "startLine": 38,
+        "startChar": 77,
+        "endLine": 38,
+        "endChar": 92
+      },
+      "revId": "39b2db9a1e0c442404ed7f105c5eaf62fe8a9194",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "14eab1ae_e43e11b9",
+        "filename": "fpm/scripts/before-install.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1006192
+      },
+      "writtenOn": "2026-11-30T14:39:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "040de92b_7d0955ce",
       "range": {
         "startLine": 38,
         "startChar": 77,
