@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a35654a6_670ff448",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1054778
+      },
+      "writtenOn": "2026-11-30T08:37:48Z",
+      "side": 1,
+      "message": "```suggestion\nThe affected Base64 decoder was disabled as a mitigation because the vulnerability was disclosed before a patch was available. Version 21.0.13.1 includes the fix, making the Java option no longer necessary\n\nThis reverts commit e042e058900eb58312abcebf2151aabd55e5cce3.\n```",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 61
+      },
+      "revId": "4c5043b7de237bb9fc23531eb0f24f2c0759812b",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    }
+  ]
+}
