@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f94cf8ad_c011d6d6",
+        "filename": "fpm/scripts/before-install.sh",
+        "patchSetId": 7
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1054778
+      },
+      "writtenOn": "2026-12-01T11:58:11Z",
+      "side": 1,
+      "message": "This is not needed since the Makefile already adds the shebang at the beginning of the script.\n\nThis will be considered as a comment",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 14
+      },
+      "revId": "a0a667498b43186cff489117f04d70799ca3f70d",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    }
+  ]
+}
