@@ -34,6 +34,24 @@
       "parentUuid": "a18bd0ba_989a5986",
       "revId": "480a814aa8807f63d571a4fffca2b2953dad9c65",
       "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "33715bd5_920885be",
+        "filename": "fpm/scripts/before-install.sh",
+        "patchSetId": 6
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1054778
+      },
+      "writtenOn": "2026-12-01T08:58:53Z",
+      "side": 1,
+      "message": "The problem is not the PATCH version, but the fact that the check in OR might skip the test of JAVA_FIX.\n\n\n\n\n\n```suggestion\ntest $JAVA_MINOR -ge 1 || [ \"$JAVA_PATCH\" -gt 13 ] || { [ \"$JAVA_PATCH\" -eq 13 ] \u0026\u0026 [ \"$JAVA_FIX\" -ge 1 ]; } || test $JAVA_FIX -ge 1 || \\\n```",
+      "parentUuid": "2248a017_dafdb384",
+      "revId": "480a814aa8807f63d571a4fffca2b2953dad9c65",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
     }
   ]
 }
