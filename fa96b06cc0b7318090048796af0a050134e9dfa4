@@ -39,6 +39,30 @@
       "message": "We have the same issue here: it won\u0027t fail if `JAVA_VERSION` is empty.",
       "revId": "fa96b06cc0b7318090048796af0a050134e9dfa4",
       "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a92e5c8b_41836209",
+        "filename": "fpm/scripts/before-install.sh",
+        "patchSetId": 9
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1054778
+      },
+      "writtenOn": "2026-12-01T12:06:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2f14532c_ed7864b9",
+      "range": {
+        "startLine": 26,
+        "startChar": 29,
+        "endLine": 26,
+        "endChar": 107
+      },
+      "revId": "fa96b06cc0b7318090048796af0a050134e9dfa4",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
     }
   ]
 }
