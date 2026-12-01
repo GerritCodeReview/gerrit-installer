@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a18bd0ba_989a5986",
+        "filename": "fpm/scripts/before-install.sh",
+        "patchSetId": 6
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1054778
+      },
+      "writtenOn": "2026-12-01T08:48:56Z",
+      "side": 1,
+      "message": "Version `21.0.13` would make the check fail, even if $JAVA_FIX is \u003c 0:\n\n```\n\u003e (test 0 -ge 1 || test 13 -ge 13 || test 0 -ge 1) \u0026\u0026 echo \"OK\"\nOK\n```",
+      "revId": "480a814aa8807f63d571a4fffca2b2953dad9c65",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    }
+  ]
+}
