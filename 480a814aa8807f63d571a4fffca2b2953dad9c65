@@ -52,6 +52,24 @@
       "parentUuid": "2248a017_dafdb384",
       "revId": "480a814aa8807f63d571a4fffca2b2953dad9c65",
       "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2395f0a0_7f7b603c",
+        "filename": "fpm/scripts/before-install.sh",
+        "patchSetId": 6
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1006192
+      },
+      "writtenOn": "2026-12-01T09:33:01Z",
+      "side": 1,
+      "message": "Point taken, let me re-express the whole condition.",
+      "parentUuid": "33715bd5_920885be",
+      "revId": "480a814aa8807f63d571a4fffca2b2953dad9c65",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
     }
   ]
 }
