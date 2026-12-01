@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "158e2751_ecff123d",
+        "filename": "fpm/scripts/before-install.sh",
+        "patchSetId": 8
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1006192
+      },
+      "writtenOn": "2026-12-01T11:51:13Z",
+      "side": 1,
+      "message": "This exists the subshell, not the entire shell script.\n\nTherefore, this won\u0027t fail during the installation process; I see the following output:\n\n```\nChecking for Java4Shell (CVE-2026-114938) ... FAILED: Upgrade Java to 21.0.13.1 or later\nOK\n```",
+      "range": {
+        "startLine": 42,
+        "startChar": 2,
+        "endLine": 42,
+        "endChar": 63
+      },
+      "revId": "89762fb0ea43f7e2699afd6580482f49835391ce",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    }
+  ]
+}
