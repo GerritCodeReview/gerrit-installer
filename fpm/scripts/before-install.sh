@@ -21,17 +21,38 @@ then
   echo "DONE"
 fi
 
-
 echo -n "Checking Java version ... "
-JAVA_VERSION=$(java -version 2>&1)
-[ $? != 0 ] && echo -e "NOT FOUND\nPlease install Java 21 or later and try again" && exit 2
-
-if [[ $JAVA_VERSION =~ .*\"(1\.)?([0-9]{1,2})\.[^\"_]+ ]]
+JAVA_VERSION=$(java -version 2>&1 | head -n 1 | grep -oE '[0-9]+(\.[0-9]+)*' | head -n 1)
+if test -z "$JAVA_VERSION"
 then
-  VERSION="${BASH_REMATCH[2]}"
+  echo -e "NOT FOUND\nPlease install Java 25 or later and try again"
+  exit 2
 fi
-echo "$VERSION"
-test "$VERSION" -lt "25" && echo "ERROR: Java 25 or later is required by Gerrit" && exit 3
+
+IFS='.' read -r VERSION JAVA_MINOR JAVA_PATCH JAVA_FIX <<< "$JAVA_VERSION"
+export VERSION="${VERSION:-0}"
+export JAVA_MINOR="${JAVA_MINOR:-0}"
+export JAVA_PATCH="${JAVA_PATCH:-0}"
+export JAVA_FIX="${JAVA_FIX:-0}"
+
+if test $VERSION -ne 25
+then
+  echo -e "$VERSION is UNSUPPORTED: please install Java 25"
+  exit 3
+fi
+
+echo $JAVA_VERSION
+
+echo -n "Checking for Java4Shell (CVE-2026-114938) ... "
+if test $JAVA_MINOR -ge 1 || \
+  test $JAVA_PATCH -ge 6 || \
+  (test $JAVA_PATCH -eq 5 && test $JAVA_FIX -ge 1)
+then
+  echo "OK"
+else
+  echo "FAILED: Upgrade Java to 25.0.5.1 or later"
+  exit 4
+fi
 
 # Script is invoked even before upgrade, we need to stop Gerrit if active
 GERRIT_PID=$(ps -o pid,command -u $USER | grep gerrit | awk '{print $1}')
